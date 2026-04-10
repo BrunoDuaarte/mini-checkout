@@ -1,0 +1,42 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "CAMISETA BRANCA HERING BASIC P",
+      "preco": 45.89,
+      "criadoEm": "2026-04-10T03:23:58.323Z"
+    },
+    {
+      "id": 2,
+      "nome": "CAMISETA BRANCA HERING BASIC M",
+      "preco": 0,
+      "criadoEm": "2026-04-10T03:24:17.348Z"
+    }
+  ],
+  "pedidos": [
+    {
+      "id": 1,
+      "status": "ABERTO",
+      "itens": [
+        {
+          "produtoId": 1,
+          "nomeProduto": "CAMISETA BRANCA HERING BASIC P",
+          "precoUnitario": 45.89,
+          "quantidade": 2
+        },
+        {
+          "produtoId": 2,
+          "nomeProduto": "CAMISETA BRANCA HERING BASIC M",
+          "precoUnitario": 0,
+          "quantidade": 1
+        }
+      ],
+      "total": 91.78,
+      "criadoEm": "2026-04-10T03:24:43.297Z"
+    }
+  ],
+  "nextId": {
+    "produto": 3,
+    "pedido": 2
+  }
+}
